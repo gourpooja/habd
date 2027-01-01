@@ -1,0 +1,12 @@
+{
+  "username": "",
+  "password": "",
+  "poll_seconds": 45,
+  "host": "127.0.0.1",
+  "port": 8080,
+  "status_page": "",
+  "limits": { "temp_warning": 60, "temp_critical": 70, "lr_diff": 15, "side_diff": 20 },
+  "locations": [
+    { "code": "WFD", "name": "Whitefield", "url": "https://iqnetsystems.com/HAHW/WFD/" }
+  ]
+}
